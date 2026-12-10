@@ -8,3 +8,6 @@ Questo repository è stato creato per esercitarsi con le funzioni principali di 
 * Gestione dei branch e unione tramite Pull Request
 
 Repository creato per l'Esercizio 1 su GitHub
+
+## Autore
+Progetto realizzato da: Alessandro Luna Lopez
