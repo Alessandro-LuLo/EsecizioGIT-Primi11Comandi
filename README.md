@@ -1,1 +1,8 @@
 # EsecizioGIT-Primi11Comandi
+
+Questo repository è stato creato per esercitarsi con le funzioni principali di Git e GitHub, tra cui commit, branch e Pull Request.
+
+## Cosa contiene questo esercizio
+* Creazione di un repository pubblico
+* Modifica del file README.md in formato Markdown
+* Gestione dei branch e unione tramite Pull Request
